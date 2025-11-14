@@ -1,73 +1,49 @@
-# React + TypeScript + Vite
+# Omar Guzmán's Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains the source code for my personal portfolio and online resume. The goal of this project is to showcase my professional experience, technical skills, certifications, and projects.
 
-Currently, two official plugins are available:
+**This project is a migration from a static website (HTML and CSS) to a modern web application.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+You can view the live deployed site here:
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+**[Link to your Vercel or Netlify site]** (<- Paste your link here once deployed!)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📸 Screenshot
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+(I recommend adding a screenshot of your finished site here!)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+`![Portfolio website screenshot](YOUR_IMAGE_LINK.png)`
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🛠️ Tech Stack
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+This project was built from scratch using the following technologies:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* **[React](https://react.dev/)**: A JavaScript library for building user interfaces.
+* **[TypeScript](https://www.typescriptlang.org/)**: A superset of JavaScript that adds static typing for safer and more maintainable code.
+* **[Vite](https://vitejs.dev/)**: An extremely fast native ESM development server and build tool.
+* **HTML5**: For semantic structure.
+* **CSS3**: For styling (using the base styles from the original project).
+
+## ✨ Features
+
+* **Modular Components**: The application is broken down into reusable React components for each section of the resume (Header, Education, Experience, etc.).
+* **Type-Safe**: Use of TypeScript to define data shapes and components.
+* **Professional Experience**: Displays my career history and responsibilities.
+* **Education & Certifications**: Highlights my academic background and key certifications, such as **AZ-104 Microsoft Azure Administrator**.
+* **Social Links**: Direct links to my professional profiles.
+* **Coming Soon**: Implementation of a functional contact form.
+
+---
+
+## 👤 Contact
+
+Thanks for visiting my project! Feel free to get in touch.
+
+* **LinkedIn**: [https://www.linkedin.com/in/omar-guzman88/](https://www.linkedin.com/in/omar-guzman88/)
+* **GitHub**: [https://github.com/omaarguzman](https://github.com/omaarguzman)
